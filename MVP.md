@@ -6,11 +6,11 @@ partyBnB, app inspired by AirBnB, is a social media application that allows user
 * Users can sign up, sign in, log out
 * Users can't use certain features without logging in (creating spots & bookings)
 
-## 3. spots(2 days)
+## 3. Spots(2 days)
 * Logged in users can create spots
 * Users can view a list of spots
 
-## 4. bookings(2 days)
+## 4. Bookings(2 days)
 * Logged in users can book a spot
 
 ## 5. Reviews(2 days)
